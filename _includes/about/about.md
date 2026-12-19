@@ -26,6 +26,8 @@
 
 I am a Research Scientist at **NVIDIA Research** in New York City, where I work on scientific reasoning and autonomous agents. I received my PhD in Computer Science and Engineering from the **University of Michigan**, where I was advised by [Honglak Lee](https://web.eecs.umich.edu/~honglak/) and [Lu Wang](https://web.eecs.umich.edu/~wangluxy/). My research broadly focuses on LLM reasoning, test-time learning and inference, and post-training, with a growing interest in building agents capable of autonomous scientific discovery.
 
+At NVIDIA, I currently work on two threads. The first is **post-training data for computer-use agents**: I build the supervised fine-tuning (SFT) data for ProCUA. The second is **test-time self-pretraining**, where a model explores a new environment, writes its own documents about what it finds, and then trains on them, which lets it keep improving after deployment (see [Selected Works](#selected-works)).
+
 Previously, I had the opportunity to work with wonderful researchers across academia and industry. In 2024, I joined the CodeGen team at **Cohere**, led by [Matthias Gallé](https://scholar.google.com/citations?user=P-md_yYAAAAJ&hl=en), where I worked on large-scale model merging. In 2023, I interned at the **Allen Institute for AI (AI2)**, working with Iz Beltagy and Hao Peng on training language models to [attribute their generated content to pretraining data](https://arxiv.org/abs/2404.01019). In 2021, I worked at **Amazon AWS** with [Kathy McKeown](http://www.cs.columbia.edu/~kathy/). Earlier, I interned at **Naver Labs Europe**, where I explored controllable text generation and energy-based models with [Hady Elsahar](https://www.hadyelsahar.io/) and [Marc Dymetman](https://scholar.google.com.eg/citations?user=D6J5pooAAAAJ&hl=en).
 
 **Fun fact:** I play the piano, write, and produce my own [music](https://soundcloud.com/muhammad-khalifa/sets/1iesbut8u66r).
@@ -58,6 +60,18 @@ Previously, I had the opportunity to work with wonderful researchers across acad
 
 # Selected Works
 (For a complete list, visit my [google scholar](https://scholar.google.com/citations?user=tnmUr30AAAAJ&hl=en&authuser=3))
+
+<div style="margin: 30px 0; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px; background: #fafafa;">
+  <div style="flex: 1;">
+    <h3 style="margin: 0 0 10px 0; font-size: 1.1em;">Self-Pretraining at Test Time Enables Self-Improvement</h3>
+    <p style="margin: 5px 0; font-size: 0.9em; color: #666;">Violet Xiang*, <strong>Muhammad Khalifa*</strong>, Ian Wu, Apurva Gandhi, Nick Haber, Aviral Kumar</p>
+    <p style="margin: 5px 0; font-size: 0.85em; color: #888; font-style: italic;">Preprint 2026</p>
+    <p style="margin: 5px 0; font-size: 0.9em;">A post-trained model explores a new environment, writes documents about what it finds, and trains on them with next-token prediction. Performance rises with the amount of self-written text across legal reasoning, equational proofs, and a deep learning course.</p>
+    <p style="margin: 10px 0 0 0;">
+      <a href="https://violetxi.github.io/self-pretraining/" target="_blank" rel="noopener">[Project Page]</a>
+    </p>
+  </div>
+</div>
 
 <div style="margin: 30px 0; padding: 20px; border: 1px solid #e0e0e0; border-radius: 8px; background: #fafafa;">
   <div style="display: flex; gap: 20px; align-items: flex-start;">
