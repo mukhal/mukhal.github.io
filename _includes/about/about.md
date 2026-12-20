@@ -65,10 +65,10 @@ Previously, I had the opportunity to work with wonderful researchers across acad
   <div style="flex: 1;">
     <h3 style="margin: 0 0 10px 0; font-size: 1.1em;">Self-Pretraining at Test Time Enables Self-Improvement</h3>
     <p style="margin: 5px 0; font-size: 0.9em; color: #666;">Violet Xiang*, <strong>Muhammad Khalifa*</strong>, Ian Wu, Apurva Gandhi, Nick Haber, Aviral Kumar</p>
-    <p style="margin: 5px 0; font-size: 0.85em; color: #888; font-style: italic;">Preprint 2026</p>
+    <p style="margin: 5px 0; font-size: 0.85em; color: #888; font-style: italic;">Blog post, 2026</p>
     <p style="margin: 5px 0; font-size: 0.9em;">A post-trained model explores a new environment, writes documents about what it finds, and trains on them with next-token prediction. Performance rises with the amount of self-written text across legal reasoning, equational proofs, and a deep learning course.</p>
     <p style="margin: 10px 0 0 0;">
-      <a href="https://violetxi.github.io/self-pretraining/" target="_blank" rel="noopener">[Project Page]</a>
+      <a href="https://violetxi.github.io/self-pretraining/" target="_blank" rel="noopener">[Blog Post]</a>
     </p>
   </div>
 </div>
